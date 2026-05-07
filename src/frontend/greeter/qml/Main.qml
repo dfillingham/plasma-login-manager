@@ -155,11 +155,12 @@ Item {
                     } else if (lastLoggedInUserIndex != -1) {
                         return lastLoggedInUserIndex;
                     } else {
-                        return 0;
+                        PlasmaLogin.GreeterState.fallbackPromptUsername = PlasmaLogin.StateConfig.lastLoggedInUser;
+                        return -2;
                     }
                 }
 
-                showUserList: !PlasmaLogin.GreeterState.beyondUserLimit
+                showUserList: PlasmaLogin.GreeterState.loginState === PlasmaLogin.GreeterState.LoginState.UserList && !PlasmaLogin.GreeterState.beyondUserLimit
 
                 notificationMessage: {
                     const parts = [];

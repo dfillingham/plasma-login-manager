@@ -171,6 +171,11 @@ SessionManagementScreen {
                 passwordBox.text = PlasmaLogin.GreeterState.userPromptPassword;
             }
 
+            if (PlasmaLogin.GreeterState.fallbackPromptUsername) {
+                userNameInput.text = PlasmaLogin.GreeterState.fallbackPromptUsername;
+                PlasmaLogin.GreeterState.fallbackPromptUsername = "";
+            }
+
             passwordBox.showPassword = PlasmaLogin.GreeterState.showPassword;
         }
 

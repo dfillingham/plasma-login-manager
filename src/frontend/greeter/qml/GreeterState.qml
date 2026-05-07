@@ -63,7 +63,7 @@ Item {
         } else if (lastLoggedInUserIndex != -1) {
             return lastLoggedInUserIndex;
         } else {
-            return 0;
+            return -2;
         }
     }
     property string userListPassword: ""
@@ -72,6 +72,9 @@ Item {
     property string userPromptPassword: ""
 
     property bool showPassword: false
+
+    // Fallback for non-local users not in UserModel
+    property string fallbackPromptUsername: ""
 
     // Shared functionality
 
