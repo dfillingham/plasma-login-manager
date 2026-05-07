@@ -167,7 +167,7 @@ SessionManagementScreen {
                 root.userList.currentIndex = PlasmaLogin.GreeterState.userListIndex;
                 passwordBox.text = PlasmaLogin.GreeterState.userListPassword;
             } else {
-                userNameInput.text = PlasmaLogin.GreeterState.userPromptUsername;
+                userNameInput.text = PlasmaLogin.GreeterState.lastLoggedInUser;
                 passwordBox.text = PlasmaLogin.GreeterState.userPromptPassword;
             }
 
